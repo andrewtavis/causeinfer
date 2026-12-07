@@ -6,6 +6,10 @@ causeinfer tries to follow [semantic versioning](https://semver.org/), a MAJOR.M
 - MINOR version when we add functionality in a backwards compatible manner
 - PATCH version when we make backwards compatible bug fixes
 
+## causeinfer v2.0.2
+
+- All production and development dependencies were updated.
+
 ## causeinfer v2.0.1
 
 - Development of the project was switched to [codeberg.org/andrewtavis/causeinfer](https://codeberg.org/andrewtavis/causeinfer).

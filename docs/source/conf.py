@@ -24,7 +24,7 @@ copyright = "2019, causeinfer developers (BSD License)"
 author = "causeinfer developers"
 
 # The full version, including alpha/beta/rc tags
-release = "2.0.1"
+release = "2.0.2"
 
 # -- General configuration ---------------------------------------------------
 
